@@ -28,3 +28,11 @@ Many children have terrible handwriting, so the solution will need to be able to
 ```
 The toy orders then have to be put together and stocked into Santa’s magic storeroom sack, with its specific location recorded along with child’s details.
 ```
+
+- Important Keywords:
+    - Toy -> Storeroom Sack
+    - Sack
+        - Location and Child Details
+
+
+# Conclusion
