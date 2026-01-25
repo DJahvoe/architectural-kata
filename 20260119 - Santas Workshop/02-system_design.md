@@ -73,9 +73,10 @@ For clarifying ambiguous requirement such as "a lot of users" or "a lot of data"
         - Assume 40% via emails = 40 Millions/year = ~110K/day = 75 Write QPS
         - Assume 10% via voice phone call = 10 Millions/year = ~28K/day = 20 Write QPS
     
----In Progress ---
-- Connections: Number of active connections (e.g., WebSockets).
 - Throughput: Data transfer rate (GB/s) for media.
+    - 1 Typical Letters = 
+    - 1 Typical Email
+    - 1 Typical Voice Call File
 - Storage: Data size based on retention and object size.
 - Bottlenecks: Likely limits (e.g., DB or QPS).
 
@@ -83,11 +84,28 @@ For clarifying ambiguous requirement such as "a lot of users" or "a lot of data"
 > Design the Nouns and the Verbs of the System
 ## Core Entities
 > The Nouns in the Functional Requirements
-- 
+- General User (Children, Parents)
+- Admin User (Santa, Elf)
+- Letter
+- Email
+- VoiceCall
+- Processor (AI)
+- Order
+- Report
+- Toy
+- Sack
 
 ## API Design
 > The Verbs in the Functional Requirements
-- 
+- ✅User writes Letter, via Processor
+- ✅User sends Email, via Processor
+- ✅User sends VoiceCall, via Processor
+- ✅Processor creates Order
+- ✅Report aggregates Order
+- ✅User reads Report
+- ✅User creates Toy
+
+- ✅Sack contains Toy
 
 
 # High-Level Design
@@ -96,6 +114,39 @@ Draw a high-level diagram showing:
 - Data flow
 - Traffic patterns (if relevant, e.g., push vs pull)
 - DB schema + indexes (if needed)
+
+## ContactDB
+- ContactID
+- ContactName
+- Address
+- ContentType (Letter, Mail, VoiceCall)
+- ContentUrl
+
+## OrderDB
+- OrderID
+- ContactName
+- Address
+- OrderStatus -> ["Not Started", "In-Progress", "Done"]
+- ToyList <Toy[]>
+    - Toy <Object>
+        - ToyID
+        - ToyName
+        - Quantity
+- CreatedAt
+
+## ReportDB
+- ReportID
+- OrderList <OrderID[]>
+
+## ToyDB
+- ToyID
+- ToyName
+- RemainingQuantity
+
+
+## SackDB
+- SackID
+- OrderList <Order[]>
 
 # Detailed Design
 Identify Detailed Problem, Possible Solutions and Trade-Offs
