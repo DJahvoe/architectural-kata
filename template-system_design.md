@@ -12,19 +12,37 @@
 
 ## Core 6
 
-- Scalability: Handle the expected number of users.
-- Availability: Stay up by avoiding downtime (e.g., replication).
-- Latency: Meet acceptable response times for the use case.
-- Reliability: Always return correct results.
-- Consistency: Keep data consistent across services and sources.
-- Efficiency: Reduce waste and optimize resource usage.
+### Scalability
+> Handle the expected number of users.
+- 
+
+### Availability
+> Stay up by avoiding downtime (e.g., replication).
+- 
+
+### Latency
+> Meet acceptable response times for the use case.
+- 
+
+### Reliability
+> Always return correct results.
+- 
+
+### Consistency
+> Keep data consistent across services and sources.
+- 
+
+### Efficiency
+> Reduce waste and optimize resource usage.
+- 
 
 ## Special
 
-- Privacy: Comply with data protection rules (e.g., GDPR).
+### Privacy
+> Comply with data protection rules (e.g., GDPR).
 
 # Resource Estimation (Optional)
-For clarifying ambiguous requirement such as "a lot of users" or "a lot of data"
+> For clarifying ambiguous requirement such as "a lot of users" or "a lot of data"
 
 ## Number to Clarify
 - Daily Users, Daily Active Users
