@@ -56,22 +56,22 @@
 - Bottlenecks: Likely limits (e.g., DB or QPS).
 
 # Core Entities & API Design
-Design the Nouns and the Verbs of the System
+> Design the Nouns and the Verbs of the System
 ## Core Entities
-The Nouns in the Functional Requirements
+> The Nouns in the Functional Requirements
 - 
 
 ## API Design
-The Verbs in the Functional Requirements
+> The Verbs in the Functional Requirements
 - 
 
 
 # High-Level Design
-Draw a high-level diagram showing:
+> Draw a high-level diagram showing
 - Components + interactions
 - Data flow
 - Traffic patterns (if relevant, e.g., push vs pull)
 - DB schema + indexes (if needed)
 
 # Detailed Design
-Identify Detailed Problem, Possible Solutions and Trade-Offs
+> Identify Detailed Problem, Possible Solutions and Trade-Offs
